@@ -7,7 +7,7 @@ This project aims to develop and evaluate machine learning models for detecting 
 The dataset used consists of two CSV files:
 - `Fake.csv`: Contains articles labeled as fake news (Label: 0).
 - `True.csv`: Contains articles labeled as true news (Label: 1).
-
+dataset link: https://www.kaggle.com/datasets/rahulogoel/isot-fake-news-dataset
 These datasets were combined, labeled, and then shuffled to create a balanced dataset for model training.
 
 ## Data Preprocessing
